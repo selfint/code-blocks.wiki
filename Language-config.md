@@ -1,4 +1,4 @@
-# c-sharp
+# csharp (C#)
 
 ```json
 
